@@ -1,0 +1,9 @@
+work/
+.venv/
+*.mp3
+*.wav
+*.m4a
+*.mp4
+*.srt
+*.vtt
+*.tsv
